@@ -1,0 +1,1 @@
+# KairosCloud.Adaptive.WorkerPool
